@@ -1,0 +1,104 @@
+{
+  "timelineCombo": [
+    {
+      "displayField": "20 minutes",
+      "valueField": "20 minutes",
+      "shortcut": "20m",
+      "minutes": 20
+    },
+    {
+      "displayField": "30 minutes",
+      "valueField": "30 minutes",
+      "shortcut": "30m",
+      "minutes": 30
+    },
+    {
+      "displayField": "1 hour",
+      "valueField": "1 hour",
+      "shortcut": "1h",
+      "hours": 1
+    },
+    {
+      "displayField": "2 hours",
+      "valueField": "2 hours",
+      "shortcut": "2h",
+      "hours": 2
+    },
+    {
+      "displayField": "5 hours",
+      "valueField": "5 hours",
+      "shortcut": "5h",
+      "hours": 5
+    },
+    {
+      "displayField": "10 hours",
+      "valueField": "10 hours",
+      "shortcut": "10h",
+      "hours": 10
+    },
+    {
+      "displayField": "12 hours",
+      "valueField": "12 hours",
+      "shortcut": "12h",
+      "hours": 12
+    },
+    {
+      "displayField": "24 hours",
+      "valueField": "24 hours",
+      "shortcut": "1d",
+      "hours": 24
+    },
+    {
+      "displayField": "2 days",
+      "valueField": "2 days",
+      "shortcut": "2d",
+      "days": 2
+    },
+    {
+      "displayField": "3 days",
+      "valueField": "3 days",
+      "shortcut": "3d",
+      "days": 3
+    },
+    {
+      "displayField": "7 days",
+      "valueField": "7 days",
+      "shortcut": "7d",
+      "days": 7
+    },
+    {
+      "displayField": "14 days",
+      "valueField": "14 days",
+      "shortcut": "14d",
+      "days": 14
+    },
+    {
+      "displayField": "30 days",
+      "valueField": "30 days",
+      "shortcut": "30d",
+      "days": 30
+    },
+    {
+      "displayField": "60 days",
+      "valueField": "60 days",
+      "shortcut": "60d",
+      "days": 60
+    },
+    {
+      "displayField": "90 days",
+      "valueField": "90 days",
+      "shortcut": "90d",
+      "days": 90
+    },
+    {
+      "displayField": "Last week",
+      "valueField": "1 week_last"
+    },
+    {
+      "displayField": "Last Month",
+      "valueField": "1 month_last"
+    }
+  ],
+  "start": "2026-12-01 09:00",
+  "end": "2026-12-10 18:00"
+}

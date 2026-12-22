@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="State / Major">
+<path id="Vector" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16Z" fill="#F89F00"/>
+<g id="Vector_2">
+<path d="M8 4.3V8.9Z" fill="black"/>
+<path d="M8 4.3V8.9" stroke-width="1.8" stroke-linecap="round" stroke="white"/>
+</g>
+<path id="Vector_3" d="M8 12.45C8.5799 12.45 9.05 11.9799 9.05 11.4C9.05 10.8201 8.5799 10.35 8 10.35C7.4201 10.35 6.95 10.8201 6.95 11.4C6.95 11.9799 7.4201 12.45 8 12.45Z" fill="white"/>
+</g>
+</svg>
